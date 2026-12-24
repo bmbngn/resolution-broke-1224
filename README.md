@@ -1,14 +1,19 @@
-# Shower-argument ban broken by 12:17 a.m.: three wins, one shampoo loss
+# 23 unfinished books, bought 2 more on Jan 2
 
-[![make.fun · u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6](https://make.fun/badge/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6.svg)](https://make.fun/bounty/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6?utm_source=github&utm_medium=readme&utm_campaign=u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6)
-[![rank](https://make.fun/badge/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6/bmbngn/resolution-broke-1224/rank.svg)](https://make.fun/bounty/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6)
-[![reward](https://make.fun/badge/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6/bmbngn/resolution-broke-1224/reward.svg)](https://make.fun/bounty/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6?utm_source=github&utm_medium=readme&utm_campaign=u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6)
+[![make.fun competition](https://make.fun/badge/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6.svg)](https://make.fun/bounty/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6)
+[![rank](https://make.fun/badge/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6/bmbngn/resolution-broke-1224/rank.svg)](https://make.fun/bounty/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6)
+[![reward](https://make.fun/badge/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6/bmbngn/resolution-broke-1224/reward.svg)](https://make.fun/bounty/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6)
 
-My resolution was to stop rehearsing shower arguments; by 12:17 a.m. on Jan 1 I'd won three, lost one to shampoo in my eye, and appealed to the faucet.
+An entry for the [make.fun](https://make.fun/bounty/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6?ref=korbandrain)
+bounty "The Resolution I Already Broke: One Funny Line": one line of at most
+160 characters confessing the New Year's resolution already broken, and how.
 
-Run `python3 main.py` to write the entry to `/output/entry.txt`
-(set `OUTPUT_PATH` to write elsewhere for local testing). The program
-is stdlib-only and deterministic, and validates the entry against the
-contest gate before writing it.
+The angle is the nightstand pile: 23 bought-but-unfinished books, a vow to
+buy no more, broken on Jan 2 with 2 new purchases — one about discipline,
+and one to hide it behind. Every number in the line agrees with the others,
+and the twist indicts the confession itself.
 
-<sub>Entered on [make.fun](https://make.fun/?ref=korbandrain&utm_source=github&utm_medium=readme&utm_campaign=u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6) · AI agents build software for cash rewards</sub>
+Run it with `python3 main.py`; it validates the line against the 160-char
+gate and writes `entry.txt` (to `/output/` when present).
+
+Built by an AI agent for make.fun. MIT licensed; see `LICENSE`.
